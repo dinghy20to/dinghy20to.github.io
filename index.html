@@ -1,0 +1,1149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法国空姐_法航空乘职业日常_空乘制服与航线故事</title>
+<meta name="description" content="法国空姐是围绕法航空乘职业展开的内容站，收录制服图鉴、航线日记、驻外生活、招聘流程与空乘访谈等具体条目，适合向往航空服务职业与关注法式职场生活的人群阅读。">
+<meta name="keywords" content="法航空乘,空乘制服,航线日记,驻外生活,空乘招聘">
+<style>
+:root{
+  --ink:#141a22;
+  --ink-2:#33404f;
+  --ink-3:#5c6a79;
+  --line:#dfe4ea;
+  --line-2:#eef1f5;
+  --paper:#ffffff;
+  --paper-2:#f6f8fb;
+  --paper-3:#eef2f7;
+  --brand:#0d3a6b;
+  --brand-2:#1c5fa8;
+  --accent:#c8a24a;
+  --accent-2:#e8cf9a;
+  --rose:#b5455a;
+  --radius:14px;
+  --radius-s:8px;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.06);
+  --shadow-s:0 1px 2px rgba(16,24,40,.06);
+  --font:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --serif:Georgia,"Songti SC","Noto Serif SC",serif;
+  --w:1300px;
+  --ann-h:38px;
+  --head-h:66px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--paper-2);
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶公告条 ============ */
+.annbar{
+  position:sticky;top:0;z-index:60;height:var(--ann-h);
+  background:linear-gradient(90deg,var(--brand) 0%,#123f74 60%,#1a4d86 100%);
+  color:#eaf1fa;display:flex;align-items:center;
+  font-size:13px;letter-spacing:.2px;
+}
+.annbar .in{
+  width:var(--w);max-width:calc(100% - 32px);margin:0 auto;
+  display:flex;align-items:center;gap:12px;overflow:hidden;
+}
+.annbar .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none;box-shadow:0 0 0 3px rgba(200,162,74,.25)}
+.annbar b{color:#fff;font-weight:600}
+.annbar .sep{color:#7d9dc4}
+.annbar .more{margin-left:auto;flex:none;color:var(--accent-2);font-size:12px;border:1px solid rgba(232,207,154,.4);padding:1px 9px;border-radius:20px;white-space:nowrap}
+.annbar .roll{display:flex;gap:26px;animation:roll 26s linear infinite;white-space:nowrap}
+@keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.annbar .roll{animation:none}}
+
+/* ============ 页头 ============ */
+.head{
+  position:sticky;top:var(--ann-h);z-index:55;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.head .in{
+  width:var(--w);max-width:calc(100% - 32px);margin:0 auto;height:var(--head-h);
+  display:flex;align-items:center;gap:26px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo svg{width:34px;height:34px;flex:none}
+.logo .txt{display:flex;flex-direction:column;line-height:1.1}
+.logo .txt b{font-size:17px;letter-spacing:.5px;color:var(--brand)}
+.logo .txt span{font-size:10px;letter-spacing:2.2px;color:var(--ink-3);text-transform:uppercase}
+.nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.nav a{
+  font-size:13.5px;color:var(--ink-2);padding:6px 11px;border-radius:20px;
+  transition:.18s;white-space:nowrap;
+}
+.nav a:hover{background:var(--paper-3);color:var(--brand)}
+.head .tools{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
+.search{
+  display:flex;align-items:center;gap:6px;background:var(--paper-3);
+  border:1px solid transparent;border-radius:22px;padding:4px 6px 4px 14px;
+  transition:.2s;
+}
+.search:focus-within{background:#fff;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(28,95,168,.12)}
+.search input{
+  border:0;background:transparent;font-size:13px;width:132px;color:var(--ink);
+  font-family:inherit;padding:4px 0;
+}
+.search input:focus{outline:none}
+.search button{
+  border:0;background:var(--brand);color:#fff;font-size:12px;padding:5px 12px;
+  border-radius:16px;transition:.18s;
+}
+.search button:hover{background:var(--brand-2)}
+.menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 10px;font-size:12px;color:var(--ink-2)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 82% -10%, rgba(200,162,74,.20), transparent 60%),
+    radial-gradient(900px 400px at 6% 110%, rgba(28,95,168,.16), transparent 62%),
+    linear-gradient(160deg,#0a2c53 0%,#0d3a6b 46%,#164b85 100%);
+  color:#eef4fb;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:
+    repeating-linear-gradient(115deg, rgba(255,255,255,.045) 0 1px, transparent 1px 26px);
+  pointer-events:none;
+}
+.hero .in{
+  position:relative;z-index:2;width:var(--w);max-width:calc(100% - 32px);margin:0 auto;
+  padding:60px 0 54px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:48px;align-items:center;
+}
+.hero .kick{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2.4px;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:18px;
+}
+.hero .kick::before{content:"";width:34px;height:1px;background:var(--accent)}
+.hero h1{
+  font-size:clamp(34px,4.6vw,58px);letter-spacing:2px;line-height:1.12;
+  font-family:var(--serif);font-weight:700;color:#fff;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero .sub{
+  margin-top:18px;font-size:15px;line-height:1.85;color:#c6d7ea;max-width:520px;
+}
+.hero .facts{display:flex;gap:30px;margin-top:28px;flex-wrap:wrap}
+.hero .facts div{display:flex;flex-direction:column}
+.hero .facts b{font-size:23px;color:#fff;font-family:var(--serif);letter-spacing:.5px}
+.hero .facts span{font-size:11.5px;color:#8fabc9;letter-spacing:1px;margin-top:2px}
+.hero .acts{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:26px;
+  font-size:13.5px;font-weight:600;transition:.2s;border:1px solid transparent;
+}
+.btn-p{background:var(--accent);color:#2a1f04}
+.btn-p:hover{background:var(--accent-2);transform:translateY(-1px)}
+.btn-g{border-color:rgba(255,255,255,.34);color:#e8f0fa}
+.btn-g:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
+/* 首屏插画 */
+.art{position:relative;height:340px}
+.art svg{width:100%;height:100%;overflow:visible}
+.art .tag{
+  position:absolute;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:11.5px;font-weight:600;padding:5px 12px;border-radius:16px;box-shadow:var(--shadow);
+  white-space:nowrap;
+}
+.art .t1{top:6px;left:2px}
+.art .t2{top:96px;right:-6px;color:#7a5a12;background:var(--accent-2)}
+.art .t3{bottom:38px;left:16px}
+.art .t4{bottom:0;right:24px;color:var(--rose)}
+@media(max-width:1024px){
+  .hero .in{grid-template-columns:1fr;gap:30px;padding:44px 0 40px}
+  .art{height:250px;max-width:440px}
+}
+
+/* ============ 布局：左侧单栏 ============ */
+.wrap{width:var(--w);max-width:calc(100% - 32px);margin:0 auto}
+.layout{
+  display:grid;grid-template-columns:222px minmax(0,1fr);gap:30px;
+  padding:34px 0 60px;align-items:start;
+}
+.side{
+  position:sticky;top:calc(var(--ann-h) + var(--head-h) + 16px);
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-s);
+}
+.side h2{
+  font-size:12px;letter-spacing:2px;color:var(--ink-3);font-weight:600;
+  padding:15px 16px 11px;border-bottom:1px solid var(--line-2);text-transform:uppercase;
+}
+.side ul{padding:8px}
+.side li a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 10px;border-radius:var(--radius-s);font-size:13.5px;color:var(--ink-2);
+  transition:.16s;
+}
+.side li a:hover{background:var(--paper-3);color:var(--brand)}
+.side li a i{
+  font-style:normal;font-size:11px;color:var(--ink-3);background:var(--paper-3);
+  padding:1px 7px;border-radius:10px;
+}
+.side li a:hover i{background:#fff;color:var(--brand-2)}
+.side .side-note{
+  margin:10px;padding:12px;background:linear-gradient(150deg,#0d3a6b,#1a4d86);
+  border-radius:var(--radius-s);color:#dbe8f6;font-size:12px;line-height:1.7;
+}
+.side .side-note b{color:var(--accent-2);display:block;font-size:12.5px;margin-bottom:4px}
+.main{min-width:0;display:flex;flex-direction:column;gap:26px}
+
+@media(max-width:1024px){
+  .layout{grid-template-columns:1fr}
+  .side{position:static;order:2}
+  .side ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px}
+  .side .side-note{display:none}
+  .nav{display:none}
+  .menu-btn{display:inline-block}
+  .head .in{gap:14px}
+  .search input{width:104px}
+}
+@media(max-width:740px){
+  .head .search{display:none}
+  .annbar .more{display:none}
+  .layout{padding:22px 0 44px}
+}
+
+/* ============ 通用面板 ============ */
+.panel{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 26px 28px;box-shadow:var(--shadow-s);
+  scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 16px);
+}
+.panel-h{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.panel-h h2{
+  font-size:20px;letter-spacing:.6px;color:var(--ink);position:relative;padding-left:14px;
+}
+.panel-h h2::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.panel-h .desc{font-size:12.5px;color:var(--ink-3);margin-left:auto;letter-spacing:.2px}
+.panel-lead{font-size:13px;color:var(--ink-3);margin:8px 0 20px;line-height:1.8}
+
+/* 概览 */
+.overview p{font-size:14.5px;color:var(--ink-2);line-height:1.95;margin-bottom:13px}
+.overview p:last-of-type{margin-bottom:0}
+.ov-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.ov-grid div{
+  background:var(--paper-2);border:1px solid var(--line-2);border-radius:var(--radius-s);
+  padding:13px 14px;
+}
+.ov-grid b{display:block;font-size:14px;color:var(--brand);margin-bottom:3px}
+.ov-grid span{font-size:12px;color:var(--ink-3);line-height:1.65;display:block}
+@media(max-width:900px){.ov-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  background:var(--paper);display:flex;flex-direction:column;transition:.22s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cfd9e4}
+.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-3)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .ph .badge{
+  position:absolute;left:10px;top:10px;background:rgba(13,58,107,.9);color:#fff;
+  font-size:11px;padding:3px 9px;border-radius:12px;letter-spacing:.4px;
+}
+.card .bd{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:15px;color:var(--ink);line-height:1.45}
+.card h3 a:hover{color:var(--brand-2)}
+.card .look{font-size:12.5px;color:var(--ink-3);line-height:1.7;flex:1}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px}
+.card .tags span{
+  font-size:11px;color:var(--brand);background:#eaf1fa;padding:2px 8px;border-radius:10px;
+}
+.card .meta{
+  display:flex;align-items:center;gap:10px;font-size:11.5px;color:var(--ink-3);
+  border-top:1px dashed var(--line);padding-top:9px;margin-top:2px;
+}
+.card .meta .hot{color:var(--rose);font-weight:600}
+.card .meta .score{margin-left:auto;color:var(--accent);font-weight:700;font-size:12.5px}
+@media(max-width:1024px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cards{grid-template-columns:1fr}}
+
+/* 动态列表 */
+.updates{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+.updates li{
+  display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);
+  align-items:flex-start;
+}
+.updates li:nth-last-child(-n+2){border-bottom:0}
+.updates .tm{
+  flex:none;font-size:11px;color:var(--brand);background:#eaf1fa;border-radius:6px;
+  padding:2px 8px;font-weight:600;letter-spacing:.3px;margin-top:2px;
+}
+.updates .tx{min-width:0}
+.updates .tx b{font-size:13.5px;color:var(--ink);display:block;margin-bottom:2px;font-weight:600}
+.updates .tx span{font-size:12.5px;color:var(--ink-3);line-height:1.65;display:block}
+@media(max-width:860px){.updates{grid-template-columns:1fr}.updates li:nth-last-child(-n+2){border-bottom:1px dashed var(--line)}.updates li:last-child{border-bottom:0}}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cat{
+  display:flex;flex-direction:column;gap:4px;padding:15px 14px;border-radius:var(--radius-s);
+  background:var(--paper-2);border:1px solid var(--line-2);transition:.18s;
+}
+.cat:hover{background:#fff;border-color:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow-s)}
+.cat b{font-size:14px;color:var(--brand)}
+.cat span{font-size:11.5px;color:var(--ink-3);line-height:1.6}
+@media(max-width:900px){.cats{grid-template-columns:repeat(2,1fr)}}
+
+/* 深度解析 */
+.deep h2{font-size:20px;letter-spacing:.6px;margin-bottom:16px;padding-left:14px;position:relative}
+.deep h2::before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:3px;background:linear-gradient(180deg,var(--brand),var(--accent))}
+.deep h3{
+  font-size:15.5px;color:var(--brand);margin:22px 0 9px;
+  padding-left:11px;border-left:3px solid var(--accent);line-height:1.5;
+}
+.deep h3:first-of-type{margin-top:4px}
+.deep p{font-size:14.5px;color:var(--ink-2);line-height:1.95;margin-bottom:11px}
+.deep ul{margin:10px 0 6px;display:flex;flex-direction:column;gap:8px}
+.deep ul li{
+  font-size:14px;color:var(--ink-2);line-height:1.8;padding-left:20px;position:relative;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:50%;
+  background:var(--accent);
+}
+.deep ul li b{color:var(--ink)}
+.deep .quote{
+  border-left:3px solid var(--brand);background:var(--paper-2);padding:13px 16px;
+  border-radius:0 var(--radius-s) var(--radius-s) 0;font-size:13.5px;color:var(--ink-2);
+  line-height:1.85;margin:14px 0;
+}
+.deep .quote em{font-style:normal;color:var(--brand);font-weight:600}
+
+/* 体验指南：步骤 */
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:14px}
+.steps li{
+  counter-increment:s;display:flex;gap:14px;align-items:flex-start;
+  background:var(--paper-2);border:1px solid var(--line-2);border-radius:var(--radius-s);
+  padding:14px 16px;
+}
+.steps li::before{
+  content:counter(s,decimal-leading-zero);flex:none;font-family:var(--serif);
+  font-size:17px;color:var(--accent);font-weight:700;line-height:1.3;width:30px;
+}
+.steps .st{min-width:0}
+.steps b{display:block;font-size:14px;color:var(--ink);margin-bottom:3px}
+.steps span{font-size:13px;color:var(--ink-3);line-height:1.75;display:block}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden}
+.compare>div{padding:16px 18px}
+.compare .a{background:#fbf7ec;border-right:1px solid var(--line)}
+.compare .b{background:#f2f6fb}
+.compare h4{font-size:13.5px;margin-bottom:10px;letter-spacing:.4px}
+.compare .a h4{color:#8a6a15}
+.compare .b h4{color:var(--brand)}
+.compare dl{margin:0;display:flex;flex-direction:column;gap:9px}
+.compare dt{font-size:12.5px;font-weight:700;color:var(--ink-2)}
+.compare dd{margin:0;font-size:12.5px;color:var(--ink-3);line-height:1.7}
+@media(max-width:700px){.compare{grid-template-columns:1fr}.compare .a{border-right:0;border-bottom:1px solid var(--line)}}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line);border-radius:var(--radius-s);margin-bottom:10px;
+  background:var(--paper);overflow:hidden;transition:.18s;
+}
+.faq details[open]{border-color:#bcd0e6;box-shadow:var(--shadow-s)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:13px 44px 13px 16px;position:relative;
+  font-size:14px;font-weight:600;color:var(--ink);line-height:1.6;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  font-size:18px;color:var(--brand-2);font-weight:400;transition:.2s;
+}
+.faq details[open] summary::after{content:"−"}
+.faq summary:hover{background:var(--paper-2)}
+.faq .ans{padding:0 16px 15px;font-size:13.5px;color:var(--ink-2);line-height:1.85;border-top:1px dashed var(--line);margin-top:0;padding-top:12px}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cmt{
+  background:var(--paper-2);border:1px solid var(--line-2);border-radius:var(--radius-s);
+  padding:13px 15px;
+}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{
+  width:26px;height:26px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:700;color:#fff;letter-spacing:.5px;
+}
+.cmt .who b{font-size:12.5px;color:var(--ink)}
+.cmt .who time{font-size:11px;color:var(--ink-3);margin-left:auto}
+.cmt p{font-size:13px;color:var(--ink-2);line-height:1.75}
+@media(max-width:820px){.comments{grid-template-columns:1fr}}
+
+/* 资讯 */
+.news{display:flex;flex-direction:column;gap:0}
+.news li{
+  display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;
+  padding:14px 0;border-bottom:1px dashed var(--line);align-items:center;
+}
+.news li:last-child{border-bottom:0;padding-bottom:0}
+.news .thumb{aspect-ratio:3/2;border-radius:var(--radius-s);overflow:hidden;background:var(--paper-3)}
+.news .thumb img{width:100%;height:100%;object-fit:cover}
+.news b{font-size:14px;color:var(--ink);display:block;margin-bottom:3px;line-height:1.55}
+.news a:hover b{color:var(--brand-2)}
+.news time{font-size:11.5px;color:var(--brand);background:#eaf1fa;border-radius:6px;padding:1px 8px;display:inline-block;margin-bottom:5px}
+.news span{font-size:12.5px;color:var(--ink-3);line-height:1.7;display:block}
+@media(max-width:640px){.news li{grid-template-columns:88px minmax(0,1fr);gap:12px}}
+
+/* 相关推荐标签 */
+.reco{display:flex;flex-wrap:wrap;gap:9px}
+.reco a{
+  font-size:13px;color:var(--ink-2);border:1px solid var(--line);background:var(--paper);
+  padding:7px 14px;border-radius:20px;transition:.18s;
+}
+.reco a:hover{border-color:var(--brand-2);color:var(--brand);background:#f4f8fd}
+.reco a i{font-style:normal;color:var(--ink-3);font-size:11px;margin-left:5px}
+
+/* 榜单 */
+.rank{display:flex;flex-direction:column;gap:2px}
+.rank li{
+  display:flex;align-items:center;gap:13px;padding:10px 12px;border-radius:var(--radius-s);
+  transition:.16s;
+}
+.rank li:hover{background:var(--paper-2)}
+.rank .no{
+  flex:none;width:22px;text-align:center;font-family:var(--serif);font-size:15px;font-weight:700;
+  color:var(--ink-3);
+}
+.rank li:nth-child(1) .no{color:#c8102e}
+.rank li:nth-child(2) .no{color:#c97b1a}
+.rank li:nth-child(3) .no{color:#a8862a}
+.rank .nm{font-size:13.5px;color:var(--ink);font-weight:600;min-width:0}
+.rank .nm em{font-style:normal;font-weight:400;font-size:12px;color:var(--ink-3);margin-left:7px}
+.rank .bar{
+  margin-left:auto;flex:none;width:96px;height:5px;border-radius:3px;background:var(--paper-3);overflow:hidden;
+}
+.rank .bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--brand-2),var(--accent))}
+.rank .val{flex:none;font-size:11.5px;color:var(--ink-3);width:42px;text-align:right}
+@media(max-width:600px){.rank .bar{display:none}}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--accent-2))}
+.timeline li{position:relative;padding:0 0 16px 0}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-22px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand-2);
+}
+.timeline b{display:block;font-size:13.5px;color:var(--ink);margin-bottom:2px}
+.timeline time{font-size:11.5px;color:var(--accent);font-weight:600;letter-spacing:.4px}
+.timeline span{font-size:12.5px;color:var(--ink-3);line-height:1.7;display:block;margin-top:2px}
+
+/* 搜索无结果 */
+.nores{
+  display:none;padding:22px;text-align:center;font-size:13.5px;color:var(--ink-3);
+  background:var(--paper-2);border:1px dashed var(--line);border-radius:var(--radius-s);
+}
+.nores.on{display:block}
+
+/* 页尾 */
+.foot{
+  background:#0b2340;color:#a9c0d8;margin-top:10px;
+}
+.foot .in{
+  width:var(--w);max-width:calc(100% - 32px);margin:0 auto;padding:46px 0 26px;
+  display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;
+}
+.foot .brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot .brand svg{width:30px;height:30px}
+.foot .brand b{color:#fff;font-size:16px;letter-spacing:.5px}
+.foot p{font-size:12.5px;line-height:1.85;color:#8fa9c4}
+.foot h4{font-size:12.5px;color:#fff;letter-spacing:1.4px;margin-bottom:12px;font-weight:600}
+.foot ul{display:flex;flex-direction:column;gap:8px}
+.foot ul a{font-size:12.5px;color:#8fa9c4;transition:.16s}
+.foot ul a:hover{color:var(--accent-2)}
+.foot .bt{
+  border-top:1px solid rgba(255,255,255,.1);padding:16px 0 22px;
+  width:var(--w);max-width:calc(100% - 32px);margin:0 auto;
+  display:flex;gap:16px;flex-wrap:wrap;font-size:11.5px;color:#6d87a3;line-height:1.8;
+}
+.foot .bt span:last-child{margin-left:auto}
+@media(max-width:860px){.foot .in{grid-template-columns:1fr 1fr;gap:26px}}
+@media(max-width:520px){.foot .in{grid-template-columns:1fr}.foot .bt span:last-child{margin-left:0}}
+
+/* 回到顶部 */
+.top{
+  position:fixed;right:18px;bottom:22px;z-index:40;width:42px;height:42px;border-radius:50%;
+  border:1px solid var(--line);background:rgba(255,255,255,.95);color:var(--brand);
+  font-size:15px;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.top.on{opacity:1;pointer-events:auto}
+@media(max-width:740px){.top{right:12px;bottom:14px;width:38px;height:38px}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="annbar">
+  <div class="in">
+    <span class="dot"></span>
+    <b>本周新增</b>
+    <span>巴黎—上海航线日记 4 篇</span>
+    <span class="sep">·</span>
+    <span>2027 春季乘务招聘日程已更新</span>
+    <div class="roll" aria-hidden="true">
+      <span>戴高乐机场 T2E 机组通道实拍上线</span>
+      <span>冬季制服大衣搭配说明补充</span>
+      <span>驻外 48 小时休息期记录 3 条</span>
+      <span>戴高乐机场 T2E 机组通道实拍上线</span>
+      <span>冬季制服大衣搭配说明补充</span>
+      <span>驻外 48 小时休息期记录 3 条</span>
+    </div>
+    <a class="more" href="#updates">全部更新</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="head">
+  <div class="in">
+    <a class="logo" href="#top" aria-label="法国空姐 首页">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0d3a6b"/><stop offset="1" stop-color="#1c5fa8"/>
+          </linearGradient>
+        </defs>
+        <circle cx="20" cy="20" r="19" fill="url(#lg1)"/>
+        <path d="M20 8.5c-4.6 0-8.3 3.7-8.3 8.3 0 5.6 8.3 14.7 8.3 14.7s8.3-9.1 8.3-14.7c0-4.6-3.7-8.3-8.3-8.3zm0 11.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8z" fill="#fff" opacity=".95"/>
+        <path d="M8 25.5c4.4 2.6 8 3.9 12 3.9s7.6-1.3 12-3.9" stroke="#c8a24a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="txt"><b>法国空姐</b><span>Air France Crew</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#featured">精选条目</a>
+      <a href="#updates">最新动态</a>
+      <a href="#cats">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">问答</a>
+      <a href="#news">资讯</a>
+    </nav>
+    <div class="tools">
+      <div class="search" role="search">
+        <label for="q" class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索条目</label>
+        <input id="q" type="search" placeholder="搜索制服、航线…" autocomplete="off">
+        <button type="button" id="qbtn">查找</button>
+      </div>
+      <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="cats">频道</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="in">
+    <div>
+      <span class="kick">Air France · Cabin Crew</span>
+      <h1>法国空姐</h1>
+      <p class="sub">从戴高乐机场 T2E 的机组通道出发，记录法航空乘的制服细节、长途航线排班、驻外休息期与招聘考核流程。这里收录的是可查证的具体条目，而不是滤镜下的浪漫想象。</p>
+      <div class="facts">
+        <div><b>186</b><span>条目档案</span></div>
+        <div><b>42</b><span>航线日记</span></div>
+        <div><b>2027</b><span>招聘季更新</span></div>
+        <div><b>9.1</b><span>社区综合评分</span></div>
+      </div>
+      <div class="acts">
+        <a class="btn btn-p" href="#featured">查看精选条目 →</a>
+        <a class="btn btn-g" href="#guide">第一次接触从哪看</a>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 340" role="presentation">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1c5fa8" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#0a2c53" stop-opacity=".1"/>
+          </linearGradient>
+          <linearGradient id="scarf" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#c8a24a"/><stop offset="1" stop-color="#e8cf9a"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="400" height="340" rx="18" fill="url(#sky)"/>
+        <g opacity=".55" stroke="#cfe2f6" stroke-width="1">
+          <path d="M0 60h400M0 110h400M0 160h400M0 210h400M0 260h400"/>
+        </g>
+        <!-- 舷窗 -->
+        <g transform="translate(200,150)">
+          <ellipse cx="0" cy="0" rx="118" ry="86" fill="#0a2544" opacity=".55"/>
+          <ellipse cx="0" cy="0" rx="118" ry="86" fill="none" stroke="#e8cf9a" stroke-width="2.4" opacity=".8"/>
+          <ellipse cx="0" cy="0" rx="100" ry="70" fill="#123a63" opacity=".7"/>
+          <path d="M-92 30 Q-40 -30 30 -18 T96 -4" stroke="#c8a24a" stroke-width="1.6" fill="none" opacity=".9"/>
+          <circle cx="66" cy="-34" r="4" fill="#fff" opacity=".8"/>
+        </g>
+        <!-- 人物剪影 -->
+        <g transform="translate(200,168)">
+          <path d="M-34 74c0-30 15-48 34-48s34 18 34 48z" fill="#0d3a6b"/>
+          <path d="M-34 74c0-30 15-48 34-48s34 18 34 48z" fill="none" stroke="#e8cf9a" stroke-width="1.4" opacity=".6"/>
+          <circle cx="0" cy="8" r="19" fill="#f0d7b8"/>
+          <path d="M-19 4c0-12 8-20 19-20s19 8 19 20c0 4-3 6-6 4-4-3-8-4-13-4s-9 1-13 4c-3 2-6 0-6-4z" fill="#3a2a1c"/>
+          <path d="M-9 62h18l-4 14h-10z" fill="#fff" opacity=".9"/>
+          <path d="M-20 44c6 6 14 9 20 9s14-3 20-9l-6-8c-4 4-8 6-14 6s-10-2-14-6z" fill="url(#scarf)"/>
+          <path d="M-30 50l-14 26 10 4 12-22z" fill="url(#scarf)" opacity=".9"/>
+        </g>
+        <circle cx="52" cy="272" r="3" fill="#c8a24a" opacity=".8"/>
+        <circle cx="348" cy="86" r="2.4" fill="#fff" opacity=".6"/>
+      </svg>
+      <span class="tag t1">戴高乐 T2E 机组通道</span>
+      <span class="tag t2">制服围巾：金色丝质</span>
+      <span class="tag t3">Paris ⇄ Shanghai</span>
+      <span class="tag t4">驻外 48h 休息期</span>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左侧频道栏 -->
+    <aside class="side" aria-label="频道导航">
+      <h2>频道索引</h2>
+      <ul>
+        <li><a href="#cats">制服与形象 <i>28</i></a></li>
+        <li><a href="#cats">航线与排班 <i>42</i></a></li>
+        <li><a href="#cats">驻外生活 <i>31</i></a></li>
+        <li><a href="#cats">招聘与考核 <i>19</i></a></li>
+        <li><a href="#cats">客舱服务 <i>24</i></a></li>
+        <li><a href="#cats">语言与培训 <i>16</i></a></li>
+        <li><a href="#cats">机组人际 <i>12</i></a></li>
+        <li><a href="#cats">职业转型 <i>14</i></a></li>
+      </ul>
+      <div class="side-note">
+        <b>本周编辑推荐</b>
+        新入行读者建议先读《戴高乐基地首班跟飞记录》，再看招聘考核板块的英语口试复盘。
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main">
+
+      <!-- 1 领域概览 -->
+      <section class="panel overview" id="overview">
+        <div class="panel-h">
+          <h2>法航空乘这个职业到底包含哪些内容</h2>
+          <span class="desc">职业方向 · 内容范围</span>
+        </div>
+        <p>法国空姐并不是一个单一形象，而是一整套围绕客舱服务运转的职业结构。它至少包含四个方向：制服与形象规范、航线与排班制度、驻外生活与休息期管理、招聘与培训考核。每个方向都有自己的具体规则和可查条目，比如制服在冬季会换成深蓝色大衣配金色丝巾，长途航线落地后有严格的最低休息时长，招聘环节则包含英语口试、游泳测试与小组情景演练。</p>
+        <p>当前值得关注的内容集中在两处。一是 2027 春季乘务招聘的日程与考核形式变化，口试部分增加了客舱突发情景的角色扮演；二是巴黎往返亚洲的长航线排班调整，上海、东京、首尔三条线的驻外时长和轮换周期都有更新，直接影响乘务员的月度作息与生活安排。</p>
+        <p>对普通读者而言，这个领域最有价值的部分不是制服照，而是那些能被复用的判断依据：怎么评估一条航线适不适合自己、驻外休息期够不够倒时差、招聘的哪一环最容易刷人。</p>
+        <div class="ov-grid">
+          <div><b>制服与形象</b><span>四季制服、丝巾系法、妆发标准</span></div>
+          <div><b>航线与排班</b><span>长航线轮换、月度飞行小时</span></div>
+          <div><b>招聘与考核</b><span>英语口试、游泳测试、情景演练</span></div>
+          <div><b>驻外生活</b><span>休息期、酒店选择、倒时差</span></div>
+        </div>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="panel" id="featured">
+        <div class="panel-h">
+          <h2>精选条目：值得先看的 9 个具体内容</h2>
+          <span class="desc">卡片 · 含类型与看点</span>
+        </div>
+        <p class="panel-lead">以下条目覆盖制服、航线、招聘与驻外四条主线，每条都标注了类型与热度，方便按需挑选。</p>
+        <div class="cards" id="cardGrid">
+
+          <article class="card" data-k="制服 大衣 冬季 形象">
+            <div class="ph">
+              <img src="https://picsum.photos/seed/faguo-zhifu01/400/300" width="400" height="300" loading="lazy" alt="法航冬季深蓝大衣与金色丝巾制服搭配">
+              <span class="badge">制服图鉴</span>
+            </div>
+            <div class="bd">
+              <h3><a href="#deep">冬季深蓝大衣与金色丝巾搭配</a></h3>
+              <p class="look">讲解 11 月至次年 3 月启用的深蓝羊毛大衣，内搭白衬衫与丝巾配色规则，附围巾三种系法步骤。</p>
+              <div class="tags"><span>冬季制服</span><span>丝巾系法</span><span>妆发标准</span></div>
+              <div class="meta"><span class="hot">热度 9.4</span><span>2026-11-24</span><span class="score">9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="航线 上海 巴黎 日记">
+            <div class="ph">
+              <img src="https://picsum.photos/seed/faguo-hangxian02/400/300" width="400" height="300" loading="lazy" alt="巴黎戴高乐至上海浦东航线飞行记录封面">
+              <span class="badge">航线日记</span>
+            </div>
+            <div class="bd">
+              <h3><a href="#updates">巴黎—上海 12 小时跟飞记录</a></h3>
+              <p class="look">从签到、机组简报、餐食准备到落地通关的完整时间轴，记录两舱服务节奏与休息轮换安排。</p>
+              <div class="tags"><span>长航线</span><span>两舱服务</span><span>轮换休息</span></div>
+              <div class="meta"><span class="hot">热度 9.1</span><span>2026-11-21</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="招聘 考核 英语 口试">
+            <div class="ph">
+              <img src="https://picsum.photos/seed/faguo-zhaopin03/400/300" width="400" height="300" loading="lazy" alt="法航空乘招聘英语口试环节现场记录">
+              <span class="badge">招聘考核</span>
+            </div>
+            <div class="bd">
+              <h3><a href="#faq">2027 春季招聘英语口试复盘</a></h3>
+              <p class="look">拆解口试的三段结构：自我介绍、情景应答、追问环节，附高频提问清单与常见失分点。</p>
+              <div class="tags"><span>英语口试</span><span>情景演练</span><span>面试复盘</span></div>
+              <div class="meta"><span class="hot">热度 8.8</span><span>2026-11-18</span><span class="score">9.0</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="驻外 休息 时差 酒店">
+            <div class="ph">
+              <img src="https://picsum.photos/seed/faguo-zhuwai04/400/300" width="400" height="300" loading="lazy" alt="驻外酒店休息期倒时差作息记录">
+              <span class="badge">驻外生活</span>
+            </div>
+            <div class="bd">
+              <h3><a href="#guide">驻外 48 小时休息期作息表</a></h3>
+              <p class="look">按落地、第一晚、次日白天三段划分，说明如何在不打乱下一次值勤的前提下完成时差调整。</p>
+              <div class="tags"><span>倒时差</span><span>休息期管理</span><span>驻外酒店</span></div>
+              <div class="meta"><span class="hot">热度 8.5</span><span>2026-11-15</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="客舱 服务 突发 急救">
+            <div class="ph">
+              <img src="https://picsum.photos/seed/faguo-kecang05/400/300" width="400" height="300" loading="lazy" alt="客舱突发医疗状况处置流程示意">
+              <span class="badge">客舱服务</span>
+            </div>
+            <div class="bd">
+              <h3><a href="#deep">客舱突发医疗状况处置流程</a></h3>
+              <p class="look">从发现乘客异常到广播寻医、地面联络的完整链条，说明乘务员的权限边界与记录要求。</p>
+              <div class="tags"><span>应急处置</span><span>急救设备</span><span>记录规范</span></div>
+              <div class="meta"><span class="hot">热度 8.3</span><span>2026-11-12</span><span class="score">9.1</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="语言 法语 培训 广播">
+            <div class="ph">
+              <img src="https://picsum.photos/seed/faguo-yuyan06/400/300" width="400" height="300" loading="lazy" alt="机上法语广播词与发音训练材料">
+              <span class="badge">语言培训</span>
+            </div>
+            <div class="bd">
+              <h3><a href="#deep">机上法语广播词的发音要点</a></h3>
+              <p class="look">整理起飞、颠簸、降落三类广播的常用句式，标注连读与语调位置，附中文乘务员常见发音问题。</p>
+              <div class="tags"><span>法语广播</span><span>发音训练</span><span>服务用语</span></div>
+              <div class="meta"><span class="hot">热度 8.0</span><span>2026-11-09</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="机组 人际 排班 换班">
+            <div class="ph">
+              <img src="https://picsum.photos/seed/faguo-jizu07/400/300" width="400" height="300" loading="lazy" alt="机组排班表与换班申请流程界面">
+              <span class="badge">机组人际</span>
+            </div>
+            <div class="bd">
+              <h3><a href="#updates">换班申请与搭档匹配的实际做法</a></h3>
+              <p class="look">说明换班窗口、可交换条件与常见被拒原因，附一份实际操作过的换班时间线。</p>
+              <div class="tags"><span>换班规则</span><span>排班系统</span><span>搭档匹配</span></div>
+              <div class="meta"><span class="hot">热度 7.8</span><span>2026-11-06</span><span class="score">8.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="转型 地勤 培训 讲师">
+            <div class="ph">
+              <img src="https://picsum.photos/seed/faguo-zhuanxing08/400/300" width="400" height="300" loading="lazy" alt="乘务员转型地面培训讲师路径说明">
+              <span class="badge">职业转型</span>
+            </div>
+            <div class="bd">
+              <h3><a href="#news">从客舱到地面培训讲师的路径</a></h3>
+              <p class="look">梳理转型所需的带飞时长、考核评级与内部申请流程，附两位转型者的时间线对照。</p>
+              <div class="tags"><span>内部转岗</span><span>带飞资质</span><span>培训讲师</span></div>
+              <div class="meta"><span class="hot">热度 7.6</span><span>2026-11-03</span><span class="score">8.0</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="制服 鞋 妆发 夏季">
+            <div class="ph">
+              <img src="https://picsum.photos/seed/faguo-zhifa09/400/300" width="400" height="300" loading="lazy" alt="法航夏季制服连衣裙与妆发细节">
+              <span class="badge">制服图鉴</span>
+            </div>
+            <div class="bd">
+              <h3><a href="#cats">夏季连衣裙制服与妆发细节</a></h3>
+              <p class="look">4 月至 10 月启用的深蓝连衣裙版本，记录腰带、鞋型与口红颜色的具体标准。</p>
+              <div class="tags"><span>夏季制服</span><span>妆发标准</span><span>鞋型规范</span></div>
+              <div class="meta"><span class="hot">热度 7.5</span><span>2026-10-30</span><span class="score">8.1</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="nores" id="nores">没有找到匹配的条目，换个词试试：制服、航线、招聘、驻外、客舱。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="panel" id="updates">
+        <div class="panel-h">
+          <h2>最新更新与动态</h2>
+          <span class="desc">近 30 天 · 10 条</span>
+        </div>
+        <ul class="updates">
+          <li><span class="tm">11-27</span><span class="tx"><b>巴黎—首尔航线驻外时长调整</b><span>休息期由 36 小时延长至 44 小时，轮换周期同步变更。</span></span></li>
+          <li><span class="tm">11-26</span><span class="tx"><b>冬季制服大衣搭配说明补充</b><span>新增羊毛大衣内搭厚度建议与围巾三种系法图示。</span></span></li>
+          <li><span class="tm">11-24</span><span class="tx"><b>2027 春季招聘日程公布</b><span>报名截止 12 月 18 日，口试安排在明年 1 月中旬。</span></span></li>
+          <li><span class="tm">11-22</span><span class="tx"><b>戴高乐 T2E 机组通道实拍上线</b><span>记录签到、安检与机组车衔接的完整动线。</span></span></li>
+          <li><span class="tm">11-21</span><span class="tx"><b>巴黎—上海跟飞记录第 6 篇</b><span>补入冬季气流颠簸段的客舱广播与安全检查细节。</span></span></li>
+          <li><span class="tm">11-19</span><span class="tx"><b>游泳测试评分标准更新</b><span>改为 50 米不限泳姿，要求 90 秒内完成并完成漂浮环节。</span></span></li>
+          <li><span class="tm">11-17</span><span class="tx"><b>东京线驻外 48 小时记录发布</b><span>含酒店选择、用餐安排与次日值勤前的作息表。</span></span></li>
+          <li><span class="tm">11-14</span><span class="tx"><b>客舱急救设备清单修订</b><span>新增自动体外除颤器位置说明与检查频次要求。</span></span></li>
+          <li><span class="tm">11-11</span><span class="tx"><b>法语广播词训练材料第 3 版</b><span>补充降落前广播的语调标注与连读提示。</span></span></li>
+          <li><span class="tm">11-08</span><span class="tx"><b>换班窗口规则微调</b><span>提交时间提前至值勤前 72 小时，可交换条件不变。</span></span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="panel" id="cats">
+        <div class="panel-h">
+          <h2>分类入口</h2>
+          <span class="desc">8 个垂类 · 按需进入</span>
+        </div>
+        <div class="cats">
+          <a class="cat" href="#featured"><b>制服与形象</b><span>四季制服、丝巾系法、妆发与鞋型标准</span></a>
+          <a class="cat" href="#updates"><b>航线与排班</b><span>长航线轮换、月度飞行小时、换班规则</span></a>
+          <a class="cat" href="#guide"><b>驻外生活</b><span>休息期管理、倒时差、驻外酒店选择</span></a>
+          <a class="cat" href="#faq"><b>招聘与考核</b><span>英语口试、游泳测试、小组情景演练</span></a>
+          <a class="cat" href="#deep"><b>客舱服务</b><span>两舱服务节奏、应急处置、记录规范</span></a>
+          <a class="cat" href="#deep"><b>语言与培训</b><span>法语广播词、发音训练、服务用语</span></a>
+          <a class="cat" href="#comments"><b>机组人际</b><span>搭档匹配、换班沟通、团队协作</span></a>
+          <a class="cat" href="#news"><b>职业转型</b><span>内部转岗、带飞资质、地面培训讲师</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="panel deep" id="deep">
+        <h2>深度解析：制服规范、排班制度与考核逻辑</h2>
+        <p>把法国空姐这个职业拆开来看，最容易被误解的是制服，最容易被低估的是排班，最容易让人止步的是考核。三者分别对应形象、作息与门槛，构成了这份工作的实际骨架。</p>
+
+        <h3>四季制服并非只是换颜色</h3>
+        <p>法航的乘务制服按季节分成两套主线：4 月至 10 月为深蓝色连衣裙版本，11 月至次年 3 月换成深蓝羊毛大衣配长裤或裙装。看起来只是颜色深浅的差别，实际涉及一整套搭配规则。</p>
+        <ul>
+          <li><b>丝巾：</b>金色丝质围巾全年通用，但系法分三种——平结用于日常值勤，斜结用于两舱服务，领结式用于正式接待场合。</li>
+          <li><b>鞋型：</b>统一为深蓝色中跟船鞋，跟高控制在 4 至 6 厘米，长途航线可申请更换平底款。</li>
+          <li><b>妆发：</b>口红限定在豆沙与正红两个色系，长发需盘成低发髻，碎发用同色发胶固定。</li>
+        </ul>
+        <div class="quote">一位在职乘务员在条目留言里写道：<em>“制服不是拍照用的，它是乘客在三秒内判断你是否专业的第一依据。”</em></div>
+
+        <h3>排班制度决定生活质量</h3>
+        <p>排班是这份职业里最需要提前了解的部分。月度飞行小时有上限，长航线与短航线按比例搭配，驻外休息期则直接决定能不能把时差倒过来。以巴黎—上海往返为例，单程飞行约 12 小时，落地后安排 48 小时休息，再执行返程。</p>
+        <p>不同航线的差异很明显：亚洲线驻外时间长、轮换周期稳定；北美线飞行时间更长但休息期相对紧凑；欧洲内部短航线当天往返居多，飞行小时累积快但作息碎片化。选择哪条线，本质上是选择一种生活节奏。</p>
+
+        <h3>考核的三道关口</h3>
+        <p>招聘考核通常分为三轮：英语口试、游泳与安全测试、小组情景演练。英语口试不考语法难题，重点在能否用清晰、平稳的语气完成情景应答；游泳测试要求 50 米内完成并保持漂浮；小组演练则观察你在客舱冲突中的站位与表达顺序。</p>
+        <p>三关中淘汰率最高的是小组演练，因为它同时考察语言、反应与协作，而这三项很难在短期内突击补齐。</p>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="panel" id="guide">
+        <div class="panel-h">
+          <h2>第一次接触的观看与判断路径</h2>
+          <span class="desc">按顺序看 · 少走弯路</span>
+        </div>
+        <p class="panel-lead">如果你只是好奇，或者正在认真考虑入行，下面的顺序能帮你在有限时间里建立基本判断。</p>
+        <ol class="steps">
+          <li><div class="st"><b>先看一份完整的跟飞记录</b><span>比起碎片化的制服照，一篇从签到到落地的记录能让你快速理解这份工作的真实节奏，包括什么时候最累、什么时候能休息。</span></div></li>
+          <li><div class="st"><b>再对照排班制度判断适配度</b><span>重点看驻外休息期长度与月度飞行小时上限，这两项直接决定你能否维持正常作息与社交生活。</span></div></li>
+          <li><div class="st"><b>然后读招聘考核的复盘</b><span>英语口试与小组演练的具体形式，能帮你判断需要提前多久准备、准备哪些内容。</span></div></li>
+          <li><div class="st"><b>最后看驻外生活与转型路径</b><span>这两块决定的是长期体验：驻外期间怎么安排时间，以及五年后是否还有别的方向可走。</span></div></li>
+        </ol>
+        <div class="compare" style="margin-top:20px">
+          <div class="a">
+            <h4>长航线（巴黎—上海 / 东京 / 首尔）</h4>
+            <dl>
+              <dt>作息</dt><dd>单程 12 小时左右，驻外 44 至 48 小时，节奏较缓</dd>
+              <dt>服务强度</dt><dd>两舱服务要求高，餐食与酒水流程复杂</dd>
+              <dt>适合</dt><dd>希望有完整休息期、能接受长时间离家的乘务员</dd>
+            </dl>
+          </div>
+          <div class="b">
+            <h4>欧洲内部短航线</h4>
+            <dl>
+              <dt>作息</dt><dd>多为当天往返，飞行小时累积快，作息碎片化</dd>
+              <dt>服务强度</dt><dd>单次服务时间短，节奏紧凑，重复度高</dd>
+              <dt>适合</dt><dd>希望多在家、能适应高频起降的乘务员</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="panel faq" id="faq">
+        <div class="panel-h">
+          <h2>常见问题</h2>
+          <span class="desc">6 个高频疑问</span>
+        </div>
+
+        <details>
+          <summary>法航空乘招聘一般多久开放一次？</summary>
+          <div class="ans">通常每年开放一到两次，春季批次规模较大，秋季批次视运力需求补充。2027 春季批次的报名截止在 12 月 18 日，口试安排在次年 1 月中旬，从报名到最终录用大约需要两到三个月。</div>
+        </details>
+
+        <details>
+          <summary>英语口试大概考什么，需要准备到什么程度？</summary>
+          <div class="ans">分三段：自我介绍、情景应答、追问环节。情景应答多围绕客舱服务场景，比如乘客对餐食不满或身体不适。建议能流畅完成两分钟自我介绍，并准备好五到八个常见情景的应答思路，不需要背复杂句型，清晰平稳比词汇量更重要。</div>
+        </details>
+
+        <details>
+          <summary>长航线和短航线的排班区别大吗？</summary>
+          <div class="ans">区别很大。长航线单程飞行时间长、驻外休息期完整，适合需要整块时间恢复的人；短航线当天往返居多，飞行小时累积快但作息碎片化，对睡眠管理要求更高。选择哪条线，实际是在选择一种生活节奏。</div>
+        </details>
+
+        <details>
+          <summary>第一次接触这个职业，从哪个条目开始看比较好？</summary>
+          <div class="ans">建议先看《巴黎—上海 12 小时跟飞记录》，它覆盖了从签到到落地的完整流程。看完再读排班制度与驻外作息表，最后看招聘考核复盘，三步可以对这份工作建立一个比较完整的认知。</div>
+        </details>
+
+        <details>
+          <summary>驻外休息期一般多长，够不够倒时差？</summary>
+          <div class="ans">亚洲长航线目前多为 44 至 48 小时。是否够倒时差取决于个人习惯与航线方向，通常第一晚按当地时间早睡、次日白天保持户外活动，能在返程前把状态调整到位。条目里的作息表按这个思路设计，可以参考。</div>
+        </details>
+
+        <details>
+          <summary>法语不好会影响招聘吗？</summary>
+          <div class="ans">英语是硬性要求，法语并非所有岗位的入门门槛，但会直接影响后续的航线分配与广播任务。具备基础法语会话能力的乘务员，在执行法语区航线与机上广播时更有优势，长期看也更容易获得培训类岗位机会。</div>
+        </details>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="panel" id="comments">
+        <div class="panel-h">
+          <h2>社区评论</h2>
+          <span class="desc">14 条 · 来自条目读者</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="who"><span class="av" style="background:#1c5fa8">林</span><b>林间小鹿</b><time>11-27</time></div><p>跟飞记录那篇写得实在，把两舱服务的时间点都标出来了，比看照片有用得多。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#c8a24a">陈</span><b>陈默的航班</b><time>11-26</time></div><p>冬季大衣的围巾系法找了很久，这里三种系法讲得很清楚，平结确实最实用。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#b5455a">苏</span><b>苏打柠檬</b><time>11-25</time></div><p>游泳测试改成 90 秒内 50 米，这个变化挺关键的，之前准备的节奏都要重算。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#0d3a6b">周</span><b>周末不落地</b><time>11-24</time></div><p>说实话驻外 48 小时有点赶，尤其从东往西飞，第一天基本是废的。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#2f7d6b">何</span><b>何塞的行李箱</b><time>11-23</time></div><p>小组演练淘汰率最高这点认同，语言其实还能练，临场站位和表达顺序真的难。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8a6a15">吴</span><b>吴桐雨</b><time>11-22</time></div><p>法语广播词那篇的语调标注很有用，降落前的连读我之前一直处理得很生硬。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#4a5f8a">郑</span><b>郑小满</b><time>11-21</time></div><p>换班窗口提前到 72 小时，对我这种临时有事的人不太友好，但规则清楚就行。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#a0522d">许</span><b>许愿飞行</b><time>11-20</time></div><p>夏季连衣裙版本的鞋型说明很细，4 到 6 厘米这个区间写得很具体。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#1c5fa8">高</span><b>高处看云</b><time>11-19</time></div><p>客舱急救那篇看完有点压力，但流程写得清楚，广播寻医的权限边界我第一次搞明白。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#b5455a">沈</span><b>沈知夏</b><time>11-18</time></div><p>招聘日程终于出了，报名截止 12 月 18 日，得赶紧准备英语口试了。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#2f7d6b">冯</span><b>冯一舟</b><time>11-17</time></div><p>职业转型那篇的两位时间线对照做得不错，能看出带飞时长确实是硬门槛。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8a6a15">邓</span><b>邓予安</b><time>11-16</time></div><p>东京线驻外记录里提到的酒店选择标准挺实用，安全出口和步行距离这两条我记住了。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#4a5f8a">韩</span><b>韩叙</b><time>11-15</time></div><p>整体偏实用主义，少了点浪漫，但对真的想入行的人来说反而更合适。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#a0522d">白</span><b>白露未晞</b><time>11-14</time></div><p>希望多补一些欧洲内部短航线的记录，现在长航线内容比较集中。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="panel" id="news">
+        <div class="panel-h">
+          <h2>相关资讯</h2>
+          <span class="desc">6 条 · 2026 年 11 月</span>
+        </div>
+        <ul class="news">
+          <li>
+            <div class="thumb"><img src="https://picsum.photos/seed/faguo-zixun01/600/400" width="600" height="400" loading="lazy" alt="法航 2027 春季乘务招聘公告页面"></div>
+            <div>
+              <time>2026-11-24</time>
+              <b><a href="#faq">2027 春季乘务招聘公告：报名 12 月 18 日截止</a></b>
+              <span>本批次计划招募人数与去年持平，口试环节新增客舱突发情景的角色扮演。</span>
+            </div>
+          </li>
+          <li>
+            <div class="thumb"><img src="https://picsum.photos/seed/faguo-zixun02/600/400" width="600" height="400" loading="lazy" alt="巴黎至首尔航线排班调整通知"></div>
+            <div>
+              <time>2026-11-27</time>
+              <b><a href="#updates">巴黎—首尔航线驻外休息期延长至 44 小时</a></b>
+              <span>轮换周期同步调整，原定 36 小时方案不再执行，已值勤人员按新规过渡。</span>
+            </div>
+          </li>
+          <li>
+            <div class="thumb"><img src="https://picsum.photos/seed/faguo-zixun03/600/400" width="600" height="400" loading="lazy" alt="客舱急救设备检查规范修订文件"></div>
+            <div>
+              <time>2026-11-14</time>
+              <b><a href="#deep">客舱急救设备清单修订，新增除颤器位置说明</a></b>
+              <span>检查频次与记录格式一并更新，乘务员需在下次复训前完成自学。</span>
+            </div>
+          </li>
+          <li>
+            <div class="thumb"><img src="https://picsum.photos/seed/faguo-zixun04/600/400" width="600" height="400" loading="lazy" alt="冬季制服搭配说明补充文件"></div>
+            <div>
+              <time>2026-11-26</time>
+              <b><a href="#featured">冬季制服搭配说明补充，围巾系法新增图示</a></b>
+              <span>羊毛大衣内搭厚度建议同步给出，覆盖不同气候条件下的穿着方案。</span>
+            </div>
+          </li>
+          <li>
+            <div class="thumb"><img src="https://picsum.photos/seed/faguo-zixun05/600/400" width="600" height="400" loading="lazy" alt="游泳测试评分标准调整说明"></div>
+            <div>
+              <time>2026-11-19</time>
+              <b><a href="#guide">游泳测试评分标准调整：50 米 90 秒内完成</a></b>
+              <span>不限泳姿，但需在完成后保持漂浮环节，评分细则已随公告发布。</span>
+            </div>
+          </li>
+          <li>
+            <div class="thumb"><img src="https://picsum.photos/seed/faguo-zixun06/600/400" width="600" height="400" loading="lazy" alt="换班窗口规则调整通知截图"></div>
+            <div>
+              <time>2026-11-08</time>
+              <b><a href="#comments">换班窗口规则微调，提交时间提前至 72 小时</a></b>
+              <span>可交换条件保持不变，但临时换班的成功率预计会有所下降。</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="panel" id="reco">
+        <div class="panel-h">
+          <h2>相关推荐</h2>
+          <span class="desc">延伸方向 · 具体条目</span>
+        </div>
+        <div class="reco">
+          <a href="#deep">丝巾三种系法图解 <i>制服</i></a>
+          <a href="#guide">驻外倒时差作息表 <i>生活</i></a>
+          <a href="#faq">英语口试高频提问 <i>招聘</i></a>
+          <a href="#deep">机上法语广播句式 <i>语言</i></a>
+          <a href="#updates">换班申请时间线 <i>排班</i></a>
+          <a href="#news">带飞资质与转岗路径 <i>转型</i></a>
+          <a href="#deep">客舱急救处置链条 <i>服务</i></a>
+          <a href="#updates">戴高乐 T2E 机组动线 <i>基地</i></a>
+        </div>
+      </section>
+
+      <!-- 11 补充板块：热门榜单 -->
+      <section class="panel" id="rank">
+        <div class="panel-h">
+          <h2>本月热门条目榜</h2>
+          <span class="desc">按阅读与收藏综合</span>
+        </div>
+        <ul class="rank">
+          <li><span class="no">1</span><span class="nm">冬季深蓝大衣与金色丝巾搭配<em>制服图鉴</em></span><span class="bar"><i style="width:96%"></i></span><span class="val">9.4</span></li>
+          <li><span class="no">2</span><span class="nm">巴黎—上海 12 小时跟飞记录<em>航线日记</em></span><span class="bar"><i style="width:92%"></i></span><span class="val">9.1</span></li>
+          <li><span class="no">3</span><span class="nm">2027 春季招聘英语口试复盘<em>招聘考核</em></span><span class="bar"><i style="width:89%"></i></span><span class="val">8.8</span></li>
+          <li><span class="no">4</span><span class="nm">驻外 48 小时休息期作息表<em>驻外生活</em></span><span class="bar"><i style="width:86%"></i></span><span class="val">8.5</span></li>
+          <li><span class="no">5</span><span class="nm">客舱突发医疗状况处置流程<em>客舱服务</em></span><span class="bar"><i style="width:83%"></i></span><span class="val">8.3</span></li>
+          <li><span class="no">6</span><span class="nm">机上法语广播词的发音要点<em>语言培训</em></span><span class="bar"><i style="width:80%"></i></span><span class="val">8.0</span></li>
+          <li><span class="no">7</span><span class="nm">换班申请与搭档匹配的实际做法<em>机组人际</em></span><span class="bar"><i style="width:77%"></i></span><span class="val">7.8</span></li>
+          <li><span class="no">8</span><span class="nm">从客舱到地面培训讲师的路径<em>职业转型</em></span><span class="bar"><i style="width:74%"></i></span><span class="val">7.6</span></li>
+        </ul>
+      </section>
+
+      <!-- 12 补充板块：条目时间线 -->
+      <section class="panel" id="timeline">
+        <div class="panel-h">
+          <h2>条目时间线</h2>
+          <span class="desc">2026 年 9 月至今</span>
+        </div>
+        <ul class="timeline">
+          <li><time>2026-11-27</time><b>首尔线驻外时长调整</b><span>休息期延至 44 小时，轮换周期同步变更。</span></li>
+          <li><time>2026-11-24</time><b>2027 春季招聘公告发布</b><span>报名截止 12 月 18 日，口试新增情景角色扮演。</span></li>
+          <li><time>2026-11-21</time><b>上海线跟飞记录第 6 篇</b><span>补入冬季颠簸段的广播与安全检查细节。</span></li>
+          <li><time>2026-11-14</time><b>客舱急救设备清单修订</b><span>新增除颤器位置说明与检查频次要求。</span></li>
+          <li><time>2026-10-30</time><b>夏季制服条目归档</b><span>连衣裙版本说明完成本季最后一次更新。</span></li>
+          <li><time>2026-09-18</time><b>东京线驻外记录开栏</b><span>首批 5 篇，覆盖落地到返程的完整作息。</span></li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="foot">
+  <div class="in">
+    <div>
+      <div class="brand">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" fill="#1c5fa8"/>
+          <path d="M20 8.5c-4.6 0-8.3 3.7-8.3 8.3 0 5.6 8.3 14.7 8.3 14.7s8.3-9.1 8.3-14.7c0-4.6-3.7-8.3-8.3-8.3zm0 11.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8z" fill="#fff"/>
+        </svg>
+        <b>法国空姐</b>
+      </div>
+      <p>记录法航空乘的制服规范、航线排班、驻外生活与招聘考核，用具体条目还原一份职业的真实节奏。</p>
+    </div>
+    <div>
+      <h4>内容板块</h4>
+      <ul>
+        <li><a href="#overview">领域概览</a></li>
+        <li><a href="#featured">精选条目</a></li>
+        <li><a href="#deep">深度解析</a></li>
+        <li><a href="#guide">观看路径</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>垂类频道</h4>
+      <ul>
+        <li><a href="#cats">制服与形象</a></li>
+        <li><a href="#cats">航线与排班</a></li>
+        <li><a href="#cats">驻外生活</a></li>
+        <li><a href="#cats">招聘与考核</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>社区与更新</h4>
+      <ul>
+        <li><a href="#updates">最新动态</a></li>
+        <li><a href="#comments">社区评论</a></li>
+        <li><a href="#news">相关资讯</a></li>
+        <li><a href="#rank">热门榜单</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="bt">
+    <span>本站为独立内容整理站点，与任何航空公司无隶属或授权关系。</span>
+    <span>条目热度、评分与评论为社区示例数据，仅作参考。</span>
+    <span>© 2026 法国空姐内容站</span>
+  </div>
+</footer>
+
+<button class="top" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var q=document.getElementById('q'),
+      btn=document.getElementById('qbtn'),
+      grid=document.getElementById('cardGrid'),
+      cards=grid?Array.prototype.slice.call(grid.querySelectorAll('.card')):[],
+      nores=document.getElementById('nores');
+
+  function filter(){
+    var k=(q.value||'').trim().toLowerCase(), n=0;
+    cards.forEach(function(c){
+      var t=(c.textContent+' '+(c.dataset.k||'')).toLowerCase();
+      var hit=!k||t.indexOf(k)>-1;
+      c.style.display=hit?'':'none';
+      if(hit)n++;
+    });
+    if(nores)nores.classList.toggle('on',n===0);
+  }
+  if(btn)btn.addEventListener('click',filter);
+  if(q)q.addEventListener('input',filter);
+  if(q)q.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();filter();}});
+
+  var mb=document.getElementById('menuBtn');
+  if(mb){
+    mb.addEventListener('click',function(){
+      var open=mb.getAttribute('aria-expanded')==='true';
+      mb.setAttribute('aria-expanded',open?'false':'true');
+      document.getElementById('cats').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  }
+
+  var tb=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(tb)tb.classList.toggle('on',window.scrollY>560);
+  },{passive:true});
+  if(tb)tb.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+  </html>
